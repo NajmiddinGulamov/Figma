@@ -1,0 +1,133 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+/* .part{
+    text-align: center;
+    color: green;
+    padding: 12px;
+} */
+
+
+body {
+  display: flex;
+}
+
+#yuqori {
+  width: 400px;
+  height: 60px;
+  border: 2px solid rgb(3, 255, 3);
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+  padding: 20px;
+  font-size: 20px;
+  align-items: center;
+  box-shadow: 0 0 10px 10px rgb(47, 255, 47);
+  color: rgb(0, 187, 9);
+}
+
+.talaba {
+  width: 300px;
+  height: 100vh;
+  background-color: rgb(255, 255, 255);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 50px;
+  border: 10px dotted rgb(255, 0, 0);
+}
+
+.talaba input {
+  width: 350px;
+  height: 40px;
+  margin-top: 20px;
+  text-indent: 20px;
+  font-size: 20px;
+  border-radius: 10px;
+  outline: none;
+}
+
+.talaba #savebtn {
+  width: 400px;
+  height: 50px;
+  margin-top: 100px;
+  font-size: 25px;
+  border-radius: 10px;
+  background-color: rgb(0, 238, 255);
+  border: 5px solid rgb(0, 238, 255);
+  color: rgb(255, 255, 255);
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.talaba #savebtn:hover {
+  box-shadow: 0 0 30px 11px rgb(0, 242, 255);
+  transition: 1s;
+}
+
+.royhat {
+  width: 1100px;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  border: 10px dashed rgb(255, 0, 0);
+  background-color: rgb(242, 242, 200);
+}
+
+.namol {
+  height: 45px;
+  display: flex;
+  justify-content: space-between;
+  width: 90%;
+  background-color: rgb(47, 47, 181);
+  align-items: center;
+  padding: 5px 50px;
+  border: 2px solid black;
+  border-radius: 10px;
+  font-size: 25px;
+  margin-top: 20px;
+  color: aliceblue;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+}
+
+#delete {
+  width: 200px;
+  height: 40px;
+  background-color: red;
+}
+
+.deletebtn {
+  width: 200px;
+  height: 40px;
+  background-color: red;
+  border-radius: 10px 20px 20px 10px;
+  color: aliceblue;
+  font-weight: 500;
+  font-size: 20px;
+}
+
+
+
+
+/*
+number → 5, 3.14
+
+string → "salom"
+
+boolean → true / false
+
+null
+
+undefined
+
+object
+
+array
+
+/*
